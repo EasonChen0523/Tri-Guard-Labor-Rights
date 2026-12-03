@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Real env files stay local. .env.example is the only committed template.
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

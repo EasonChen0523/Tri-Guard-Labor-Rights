@@ -4,26 +4,26 @@ import { Trophy, Users, TrendingUp, ShieldCheck, Briefcase, Zap, Info } from 'lu
 const SuccessStories: React.FC = () => {
   const stories = [
     {
-      title: "電商倉儲人員 - 成功補回勞保",
+      title: "電商倉儲人員 - 未投保勞保",
       scenario: "被公司要求簽署「合夥協議」，工作受主管高度指揮卻無勞保。",
-      impact: "透過本工具生成「實質僱傭關係」認定文案，同步向勞保局與勞檢處申訴。",
-      result: "主管機關判定為僱傭關係，公司受罰 10 萬並補足勞保與 6% 勞退金。",
+      impact: "可整理「實質僱傭關係」說明，同步向勞保局與勞檢處申訴。",
+      result: "示意走向：主管機關可能認定為僱傭關係，並要求補辦勞保與勞退。",
       color: "border-blue-500",
       icon: <Briefcase className="w-6 h-6 text-blue-500" />
     },
     {
-      title: "設計師 - 追回高薪低報差額",
-      scenario: "實領 6 萬但投保等級僅 27,470 元，離職後發現勞退金大幅縮水。",
-      impact: "生成三線文案，同步通知國稅局（所得不實）與勞保局（高薪低報）。",
-      result: "公司因逃漏稅與少繳保費被連環開罰，勞工成功追回 12 萬元的差額。",
+      title: "設計師 - 投保薪資偏低",
+      scenario: "實領薪資高於投保等級，離職後發現勞退金縮水。",
+      impact: "可分別整理給國稅局與勞保局的說明。",
+      result: "示意走向：少報投保薪資可能同時涉及保費與稅務，並可請求補足差額。",
       color: "border-red-500",
       icon: <TrendingUp className="w-6 h-6 text-red-500" />
     },
     {
       title: "連鎖餐飲員工 - 爭取加班費",
       scenario: "長期被要求「先打卡再加班」，國定假日也無加倍工資。",
-      impact: "利用本工具整理「排班表」與「對話紀錄」附件說明，精準引用勞基法。",
-      result: "勞檢處突擊檢查，公司補發過去兩年全體員工總計 80 萬元的加班費。",
+      impact: "可整理排班與對話紀錄的附件說明，並引用勞基法條文。",
+      result: "示意走向：勞檢可能要求補發未依法給付的加班費。",
       color: "border-yellow-500",
       icon: <Zap className="w-6 h-6 text-yellow-600" />
     }
@@ -34,9 +34,9 @@ const SuccessStories: React.FC = () => {
       <div className="text-center mb-10">
         <h2 className="text-2xl font-bold text-slate-800 flex items-center justify-center gap-2 mb-2">
           <Trophy className="w-6 h-6 text-amber-500" />
-          實戰守護案例：三線並進的力量
+          情境示例：三線可以怎麼配合
         </h2>
-        <p className="text-slate-500">了解其他勞工如何利用本工具精準出擊，拿回屬於自己的權益</p>
+        <p className="text-slate-500">以下為說明用的假設情境，不是真實個案，也不是使用本工具後的實際結果。</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -70,7 +70,7 @@ const SuccessStories: React.FC = () => {
       <div className="mt-8 text-center">
         <div className="inline-flex items-center gap-2 text-slate-400 text-xs bg-slate-100 px-4 py-1.5 rounded-full">
           <Info className="w-3 h-3" />
-          <span>本工具致力於協助勞工簡化權益爭取流程，旨在降低法律救濟門檻</span>
+          <span>以上為示意情境，並非真實個案，也不保證任何結果。</span>
         </div>
       </div>
     </section>
