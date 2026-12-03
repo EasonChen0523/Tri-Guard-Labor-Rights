@@ -204,6 +204,10 @@ const App: React.FC = () => {
         currentProjectId={currentProjectId}
       />
       
+      <div className="bg-amber-50 border-b border-amber-200 text-amber-950 text-sm text-center px-4 py-2.5">
+        本站為原型（prototype），不構成法律意見。AI 產出可能有誤，請自行查證。
+      </div>
+
       <main className="flex-grow">
         <IncidentForm 
           key={currentProjectId || 'new'}
@@ -242,8 +246,8 @@ const App: React.FC = () => {
 
       <footer className="text-center py-8 text-slate-400 text-sm border-t border-slate-100">
         <div className="max-w-4xl mx-auto px-4">
-          <p className="mb-2">本工具致力於提升勞工數位救濟能力，所有資料均在您的瀏覽器與 AI 間加密傳輸。</p>
-          <p>&copy; {new Date().getFullYear()} 勞權三線守護基地 | Power by Google Gemini 2.5/3.0</p>
+          <p className="mb-2">案件草稿存在此瀏覽器的本地儲存；按下生成時，內容會從瀏覽器送到 AI 服務。本原型不提供額外加密或安全保護。</p>
+          <p>&copy; {new Date().getFullYear()} 勞權三線守護基地</p>
         </div>
       </footer>
 
